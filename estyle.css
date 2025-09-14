@@ -9,3 +9,61 @@
      .elem {flex: 1; overflow: hidden; cursor: pointer; border-radius: 10px; transition: flex 0.5s ease-in-out;}
      .elem:hover { flex: 4; }
      h1 { text-align:center; }
+      body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    nav {
+      background: #222;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 1rem;
+    }
+    nav .logo {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 1rem;
+    }
+    nav ul li {
+      display: inline;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      padding: 0.5rem;
+      transition: background 0.3s;
+    }
+    nav ul li a:hover {
+      background: #1e90ff;
+      border-radius: 4px;
+    }
+
+    
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav ul {
+        flex-direction: column;
+        width: 100%;
+      }
+      nav ul li {
+        width: 100%;
+      }
+      nav ul li a {
+        display: block;
+        width: 100%;
+      }
+    }
+     html {
+      scroll-behavior: smooth;
+    }
